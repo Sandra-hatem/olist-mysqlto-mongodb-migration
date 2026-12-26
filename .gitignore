@@ -1,0 +1,6 @@
+compass-connections.json
+*.csv
+*.xlsx
+*.json
+.DS_Store
+Thumbs.db
